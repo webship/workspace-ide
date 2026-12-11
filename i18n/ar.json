@@ -1,0 +1,22 @@
+{
+  ", or": "، أو",
+  "Copy the path": "نسخ المسار",
+  "Edit in the Web IDE": "التحرير في Web IDE",
+  "Here, in the browser": "هنا، في المتصفح",
+  "IDE": "IDE",
+  "IntelliJ IDEA": "IntelliJ IDEA",
+  "No such menu.": "لا توجد قائمة كهذه.",
+  "No such project.": "لا يوجد مشروع بهذا الاسم.",
+  "of": "من",
+  "On the machine you are browsing from": "على الجهاز الذي تتصفح منه",
+  "Open this in the browser IDE, or hand it to an editor on your own machine": "افتح هذا في بيئة التطوير في المتصفح، أو سلّمه إلى محرر على جهازك",
+  "Opens IntelliJ IDEA on YOUR machine. Needs the JetBrains Toolbox URL handler; if nothing happens, copy the path below and run: idea <path>": "يفتح IntelliJ IDEA على جهازك أنت. يحتاج إلى معالج روابط JetBrains Toolbox؛ إن لم يحدث شيء، انسخ المسار أدناه وشغّل: idea <path>",
+  "Opens the VS Code installed on YOUR machine. Needs the vscode:// handler, which VS Code registers when it is installed.": "يفتح VS Code المثبّت على جهازك أنت. يحتاج إلى معالج vscode://، الذي يسجّله VS Code عند تثبيته.",
+  "The Web IDE is not running. Its daemon lives in this container —": "Web IDE لا يعمل. خدمته الخلفية تعمل في هذه الحاوية —",
+  "The Web IDE, opened on this folder": "Web IDE، مفتوحًا على هذا المجلد",
+  "Visual Studio Code": "Visual Studio Code",
+  "VS Code in the browser, served by this dashboard — works from any device": "VS Code في المتصفح، تقدّمه لوحة التحكم هذه — يعمل من أي جهاز",
+  "Web IDE": "Web IDE",
+  "Git worktree": "شجرة عمل Git",
+  "Git": "Git"
+}
