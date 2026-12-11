@@ -1,0 +1,20 @@
+[
+  ", or",
+  "Copy the path",
+  "Edit in the Web IDE",
+  "Here, in the browser",
+  "IDE",
+  "IntelliJ IDEA",
+  "No such menu.",
+  "No such project.",
+  "of",
+  "On the machine you are browsing from",
+  "Open this in the browser IDE, or hand it to an editor on your own machine",
+  "Opens IntelliJ IDEA on YOUR machine. Needs the JetBrains Toolbox URL handler; if nothing happens, copy the path below and run: idea <path>",
+  "Opens the VS Code installed on YOUR machine. Needs the vscode:// handler, which VS Code registers when it is installed.",
+  "The Web IDE is not running. Its daemon lives in this container —",
+  "The Web IDE, opened on this folder",
+  "Visual Studio Code",
+  "VS Code in the browser, served by this dashboard — works from any device",
+  "Web IDE"
+]
