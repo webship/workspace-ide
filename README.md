@@ -1,5 +1,9 @@
 # @webship.co/workspace-ide
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship.co/workspace-ide) · [GitHub](https://github.com/webship/workspace-ide) · [Issues](https://github.com/webship/workspace-ide/issues) · [Releases](https://github.com/webship/workspace-ide/releases) · [Docs](https://webship.co/docs/webship-workspace/1.0.x/plugins/ide) · [Webship Workspace](https://webship.co/docs/webship-workspace/1.0.x)
+<!-- links:end -->
+
 The Web IDE for the [Webship Workspace](https://github.com/webship/workspace) dashboard: the **IDE**
 menu on every project row and files page — VS Code in the browser (code-server, a daemon in the
 dashboard container, proxied at `ide.<hub_domain>`), or Visual Studio Code and IntelliJ IDEA on the
@@ -9,14 +13,16 @@ COMPOSER menu. A cached loopback probe turns the Web IDE item into the reason wh
 The daemon itself (code-server, its start script, the nginx vhost) stays with the dashboard image;
 this plugin draws the menus and expects it at `127.0.0.1:8443`.
 
-## Use it
+## Install
 
 ```bash
 cd ~/workspace
-bash core/scripts/plugins.sh --require github:webship/workspace-ide
+bash core/scripts/plugins.sh --require @webship.co/workspace-ide
 bash core/scripts/plugins.sh --activate ide --with-needs
 bash core/scripts/plugins.sh --install ide
 ```
+
+Or the same steps with the core's command line, from the workspace: `webship-workspace plugin require ide --with-needs`, then `plugin activate`, `plugin install` (and `plugin configure`) with the same name.
 
 The `workspacePlugin` block in `package.json` is the manifest the installer reads.
 
